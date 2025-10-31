@@ -1,0 +1,21 @@
+body{
+    width: 100vw;
+    height: 100vh;
+    text-align: center;
+}
+#quadrado{
+    width: 300px;
+    height: 300px;
+    border: solid 2px black;
+    background-color: lightblue;
+    margin: auto;
+    transition: all 0.5 ease;
+    
+}
+.butao{
+    padding: 10px;
+    text-align: center;
+}
+.butao:hover{
+    border-radius: 10px;
+}
